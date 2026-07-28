@@ -14,7 +14,6 @@
 
 All equations use plain-text code blocks.
 
-No LaTeX dollar delimiters are used.
 
 ---
 
