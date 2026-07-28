@@ -1,0 +1,2 @@
+goal_reached,collision,completion_time_s,localization_rmse_m,minimum_true_clearance_m,mean_speed_mps,maximum_track_count,safety_intervention_count,local_emergency_stop_count
+1,0,22.150000,0.337510,0.719751,2.478812,5,0,6
